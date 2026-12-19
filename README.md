@@ -47,3 +47,8 @@ Designing and maintaining the core protocol stack, validator topology, and devel
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yassineouaadil&show_icons=true&theme=tokyonight&hide_border=true)
 
 </div>
+<div align="center">
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25397446.svg)](https://doi.org/10.5281/zenodo.25397446)
+</div>
+
