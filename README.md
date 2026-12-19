@@ -50,5 +50,6 @@ Designing and maintaining the core protocol stack, validator topology, and devel
 <div align="center">
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25397446.svg)](https://doi.org/10.5281/zenodo.25397446)
+
 </div>
 
