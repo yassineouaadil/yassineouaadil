@@ -11,7 +11,7 @@
 
 </div>
 
----
+
 
 ## Sovereign Layer-1 Architecture — LUXA Network (`luxa-1`)
 
